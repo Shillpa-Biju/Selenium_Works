@@ -1,0 +1,27 @@
+package testNGpckg;
+
+import org.testng.annotations.Test;
+
+public class Groupingpgm {
+	
+	@Test(priority=2,groups="sanity")
+	public void test1()
+	{
+	   System.out.println("Test1");
+	}
+	
+	@Test(priority=3,groups="sanity")
+	public void test2()
+	{
+	   System.out.println("Test2");
+	}
+	
+	@Test(priority=1,groups="smoke")
+	public void test3()
+	{
+	   System.out.println("Test3");
+	}
+
+
+
+}
